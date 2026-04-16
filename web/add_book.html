@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html>
+    <head>
+        <title>Add Book Page</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Add Book</h1>
+        <p>
+            Please provide the following details:
+        </p>
+        <form action="AddBookServlet.do" method="POST">
+            <table border="1">
+                
+                    <tr>
+                        <td>Id</td>
+                        <td><input type="text" name="id"></td>
+                    </tr>
+                    <tr>
+                        <td>Theme</td>
+                        <td>
+                            <select name="theme">
+                                <option value="Novel">Novel</option>
+                                <option value="Short-Story">Short-Story</option>
+                                <option value="Comic">Comic</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Title</td>
+                        <td><input type="text" name="title"></td>
+                    </tr>
+                    <tr>
+                        <td>Type</td>
+                        <td>
+                            <select name="type">
+                                <option value="Horror">Horror</option>
+                                <option value="Sci-Fi">Sci-Fi</option>
+                                <option value="romance">romance</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><input type="submit" value="SUBMIT"></td>
+                    </tr>
+
+            </table>
+        </form>
+    </body>
+</html>
